@@ -1,0 +1,2 @@
+# No third-party packages are required for the included CSV/JSON/JSONL/TSV workflows.
+# The project uses hand-written Python and the standard library only.

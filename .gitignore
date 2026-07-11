@@ -1,0 +1,37 @@
+# Local secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Generated run outputs
+runs/*
+!runs/.gitkeep
+
+# Temporary files
+.tmp/
+tmp/
+*.tmp
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Codex/local app metadata
+.codex/
+.agents/
